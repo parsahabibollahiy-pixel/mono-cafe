@@ -4,177 +4,309 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MONO CAFE — specialty coffee, thoughtful moments, timeless taste.">
-  <title>MONO CAFE — A Taste of Luxury</title>
+
+  <title>MONO CAFE | Coffee & Experience</title>
+  <meta name="description"
+    content="MONO CAFE — A place for exceptional coffee, beautiful moments and timeless experiences.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
     rel="stylesheet">
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #10100f;
+      color: #f5f0e8;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    .brand {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .navbar {
+      background: #10100f;
+    }
+
+    .brand {
+      letter-spacing: 5px;
+      font-size: 23px;
+      color: #f5f0e8;
+    }
+
+    .nav-link {
+      color: #d5cec2;
+    }
+
+    .nav-link:hover {
+      color: #c9a878;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, rgba(0, 0, 0, .82), rgba(0, 0, 0, .2)),
+        url('4.webp') center/cover no-repeat;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 6rem);
+    }
+
+    .accent {
+      color: #c9a878;
+    }
+
+    .section-padding {
+      padding: 100px 0;
+    }
+
+    .section-label {
+      color: #c9a878;
+      letter-spacing: 4px;
+      font-size: 12px;
+    }
+
+    .menu-card {
+      background: #191816;
+      border: 1px solid #302c25;
+      height: 100%;
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .menu-card .card-body {
+      padding: 25px;
+    }
+
+    .menu-card h3 {
+      font-size: 25px;
+    }
+
+    .price {
+      color: #c9a878;
+    }
+
+    .btn-mono {
+      background: #c9a878;
+      color: #171511;
+      border: none;
+      padding: 13px 28px;
+      border-radius: 0;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-mono:hover {
+      background: #e0c397;
+      color: #171511;
+    }
+
+    .story-image {
+      width: 100%;
+      max-height: 480px;
+      object-fit: cover;
+    }
+
+    .quote-section {
+      background: #191816;
+    }
+
+    .footer {
+      background: #0a0a09;
+      color: #aaa39a;
+    }
+
+    .footer a {
+      color: #c9a878;
+      text-decoration: none;
+    }
+
+    .navbar-toggler {
+      border-color: #c9a878;
+    }
+
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+  </style>
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark py-3 sticky-top">
     <div class="container">
-      <a class="navbar-brand" href="#home">MONO<span>CAFE</span><i>.</i></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <a class="navbar-brand brand" href="#home">MONO</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="mainNavbar">
-        <ul class="navbar-nav mx-auto">
-          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#story">Our Story</a></li>
           <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
           <li class="nav-item"><a class="nav-link" href="#visit">Visit Us</a></li>
         </ul>
-        <a class="btn btn-outline-gold nav-cta" href="#menu">Explore Menu <span>↗</span></a>
       </div>
     </div>
   </nav>
 
-  <main>
-    <section class="hero-section" id="home">
-      <div class="hero-glow"></div>
-      <div class="container hero-container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6 hero-copy">
-            <p class="eyebrow"><span></span> SPECIALTY COFFEE · EST. 2024</p>
-            <h1>Find your<br>moment of <em>calm.</em></h1>
-            <p class="hero-description">Thoughtfully sourced beans, carefully crafted coffee, and a space made for
-              slowing down.</p>
-            <div class="hero-actions">
-              <a class="btn btn-gold" href="#menu">Discover our menu <span>↗</span></a>
-              <a class="text-link" href="#story">Our story <span>→</span></a>
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="col-lg-7">
+        <p class="section-label mb-4">A MOMENT OF CALM</p>
+        <h1 class="mb-4">Coffee is an <span class="accent">experience.</span></h1>
+        <p class="text-light opacity-75 mb-5">
+          Discover the art of exceptional coffee in a space
+          designed for moments that matter.
+        </p>
+        <a href="#menu" class="btn-mono">Explore Our Menu</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- STORY -->
+  <section class="section-padding" id="story">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="section-label">THE MONO EXPERIENCE</p>
+          <h2 class="display-4 mb-4">More than just a cup of coffee.</h2>
+          <p class="text-secondary">
+            At MONO, we believe the best moments are often the simplest.
+            Carefully selected coffee beans, thoughtful details and
+            a welcoming atmosphere come together to create something special.
+          </p>
+          <p class="text-secondary">
+            Take a break, enjoy the moment and make yourself at home.
+          </p>
+        </div>
+
+        <div class="col-lg-6">
+          <div id="story-image-top"
+            style="min-height:300px;background-color:rgb(37, 34, 29);display:grid;place-items:center;border-radius:30px;transition: 0.2s;">
+            <span style="font-size: 50px; font-weight:bolder;" class="accent">MONO CAFE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section-padding" id="menu">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-label">OUR SELECTION</p>
+        <h2 class="display-4">The Menu</h2>
+        <p class="text-secondary">Simple ingredients. Exceptional taste.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <article class="menu-card">
+            <img src="1.webp" alt="Freshly prepared espresso" loading="lazy" decoding="async">
+            <div class="card-body">
+              <h3>Classic Espresso</h3>
+              <p class="text-secondary">Rich, balanced and beautifully simple.</p>
+              <span class="price">€3.50</span>
             </div>
-            <div class="hero-note"><span class="note-line"></span><span>GOOD COFFEE. BETTER MOMENTS.</span></div>
-          </div>
-          <div class="col-lg-6">
-            <div class="hero-visual">
-              <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85"
-                alt="Freshly brewed specialty coffee on a cafe counter">
-              <div class="image-label"><span>01 / 03</span><span>THE DAILY RITUAL</span></div>
-              <div class="floating-stamp"><span>BREWED</span><strong>with<br>intention</strong><span>· MONO CAFE
-                  ·</span></div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="menu-card">
+            <img src="2.webp" alt="Creamy latte coffee" loading="lazy" decoding="async">
+            <div class="card-body">
+              <h3>Signature Latte</h3>
+              <p class="text-secondary">Smooth espresso with silky steamed milk.</p>
+              <span class="price">€4.50</span>
             </div>
-          </div>
+          </article>
         </div>
-      </div>
-      <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 —
-          04</span></div>
-    </section>
 
-    <section class="intro-section section-space" id="story">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-5">
-            <p class="eyebrow"><span></span> A LITTLE ABOUT US</p>
-            <h2 class="section-title">Not just coffee.<br><em>A feeling.</em></h2>
-          </div>
-          <div class="col-lg-6 offset-lg-1">
-            <p class="intro-text">We believe the best moments are often the simplest. A familiar corner, a warm cup, and
-              coffee made with care. MONO is a neighborhood pause in a world that rarely slows down.</p>
-            <a class="text-link" href="#visit">Get to know MONO <span>→</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-section section-space" id="menu">
-      <div class="container">
-        <div class="section-heading text-center">
-          <p class="eyebrow justify-content-center"><span></span> MADE WITH CARE <span></span></p>
-          <h2 class="section-title">A few <em>favorites.</em></h2>
-          <p class="section-subtitle">A considered menu for your everyday ritual.</p>
-        </div>
-        <div class="row g-4 menu-grid">
-          <div class="col-md-4">
-            <article class="menu-card">
-              <div class="menu-photo"><img
-                  src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85"
-                  alt="Espresso coffee"></div>
-              <div class="menu-info">
-                <div>
-                  <h3>Classic Espresso</h3>
-                  <p>Rich · Balanced · Smooth</p>
-                </div><span>€3.20</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="menu-card">
-              <div class="menu-photo"><img
-                  src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85"
-                  alt="Iced latte"></div>
-              <div class="menu-info">
-                <div>
-                  <h3>Iced Vanilla Latte</h3>
-                  <p>Cool · Creamy · Delicate</p>
-                </div><span>€4.80</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="menu-card">
-              <div class="menu-photo"><img
-                  src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85"
-                  alt="Cappuccino"></div>
-              <div class="menu-info">
-                <div>
-                  <h3>Silky Cappuccino</h3>
-                  <p>Velvety · Warm · Classic</p>
-                </div><span>€4.20</span>
-              </div>
-            </article>
-          </div>
-        </div>
-        <p class="menu-disclaimer">A small selection of our house favorites. Menu and prices are sample content.</p>
-      </div>
-    </section>
-
-    <section class="quote-section">
-      <div class="container text-center">
-        <p class="eyebrow justify-content-center"><span></span> THE MONO PHILOSOPHY <span></span></p>
-        <blockquote>“Take a breath.<br><em>Stay a little longer.</em>”</blockquote>
-        <span class="quote-signature">YOUR TABLE IS WAITING</span>
-      </div>
-    </section>
-
-    <section class="visit-section section-space" id="visit">
-      <div class="container">
-        <div class="visit-panel">
-          <div>
-            <p class="eyebrow"><span></span> COME FIND US</p>
-            <h2 class="section-title">Your new favorite<br><em>corner awaits.</em></h2>
-            <p class="visit-copy">Good coffee tastes even better when shared. Drop by, say hello, and make yourself at
-              home.</p>
-          </div>
-          <div class="visit-details">
-            <div><span>FIND US</span>
-              <p>12 Example Street<br>Your City</p>
+        <div class="col-md-4">
+          <article class="menu-card">
+            <img src="3.webp" alt="Refreshing iced coffee" loading="lazy" decoding="async">
+            <div class="card-body">
+              <h3>Iced Coffee</h3>
+              <p class="text-secondary">A refreshing classic for every day.</p>
+              <span class="price">€4.00</span>
             </div>
-            <div><span>OPENING HOURS</span>
-              <p>Mon – Fri · 08:00 – 18:00<br>Sat – Sun · 09:00 – 19:00</p>
-            </div>
-            <a class="btn btn-gold" href="mailto:hello@monocafe.example">Get in touch <span>↗</span></a>
-          </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-section section-padding text-center">
+    <div class="container">
+      <p class="section-label">SLOW DOWN</p>
+      <h2 class="display-5 mx-auto" style="max-width:800px;">
+        "Good coffee. Good company. Beautiful moments."
+      </h2>
+      <p class="accent mt-4">— MONO CAFE</p>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section-padding" id="visit">
+    <div class="container text-center">
+      <p class="section-label">COME SAY HELLO</p>
+      <h2 class="display-4 mb-4">Your table is waiting.</h2>
+      <p class="text-secondary mb-4">
+        Visit us for your daily coffee and a moment away from the rush.
+      </p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <p class="mb-2">Monday – Sunday</p>
+          <p class="accent mb-4">08:00 AM – 09:00 PM</p>
+          <p class="text-secondary">Your Cafe Address Here</p>
+          <a href="mailto:hello@monocafe.example" class="btn-mono mt-3">
+            Contact Us
+          </a>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="site-footer">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-      <a class="navbar-brand" href="#home">MONO<span>CAFE</span><i>.</i></a>
-      <p>© 2026 MONO CAFE. A concept website.</p>
-      <a class="back-top" href="#home">BACK TO TOP ↑</a>
+  <!-- FOOTER -->
+  <footer class="footer py-4">
+    <div class="container text-center">
+      <div class="brand mb-3">MONO</div>
+      <p class="small mb-2">Coffee. Culture. Connection.</p>
+      <p class="small mb-0">© 2026 MONO CAFE. All rights reserved.</p>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
+
 </body>
 
 </html>

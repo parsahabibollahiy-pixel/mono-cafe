@@ -626,3 +626,8 @@ a {
     text-align: center;
   }
 }
+
+#story-image-top:hover{
+  transition: 0.2s;
+  background-color:rgb(28, 26, 22)
+}
